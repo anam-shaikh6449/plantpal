@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PlantPal 🌿</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span>🌿</span>
+            <h1>PlantPal</h1>
+        </div>
+
+        <p>Your little corner of plant care</p>
+    </header>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <div>
+                <p class="small-title">WELCOME, PLANT PARENT</p>
+
+                <h2>
+                    Keep your plants<br>
+                    happy & healthy 🌱
+                </h2>
+
+                <p class="description">
+                    Keep track of watering schedules and never forget
+                    to care for your green friends.
+                </p>
+            </div>
+
+            <div class="plant-decoration">
+                🌿
+            </div>
+        </section>
+
+
+        <!-- Add Plant Section -->
+        <section class="add-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">ADD A NEW PLANT</p>
+                    <h2>Plant details</h2>
+                </div>
+
+                <span class="leaf-icon">🌱</span>
+            </div>
+
+
+            <div class="form-grid">
+
+                <div class="input-group">
+                    <label for="plantName">Plant name</label>
+
+                    <input
+                        type="text"
+                        id="plantName"
+                        placeholder="e.g. Aloe Vera"
+                    >
+                </div>
+
+
+                <div class="input-group">
+                    <label for="plantType">Plant type</label>
+
+                    <input
+                        type="text"
+                        id="plantType"
+                        placeholder="e.g. Succulent"
+                    >
+                </div>
+
+
+                <div class="input-group">
+                    <label for="lastWatered">Last watered</label>
+
+                    <input
+                        type="date"
+                        id="lastWatered"
+                    >
+                </div>
+
+
+                <div class="input-group">
+                    <label for="waterInterval">Water every</label>
+
+                    <div class="number-input">
+                        <input
+                            type="number"
+                            id="waterInterval"
+                            placeholder="7"
+                            min="1"
+                        >
+
+                        <span>days</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <button class="add-button" onclick="addPlant()">
+                <span>+</span>
+                Add plant
+            </button>
+
+        </section>
+
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <span>🌿</span>
+
+                <div>
+                    <p>Total plants</p>
+                    <strong id="totalPlants">0</strong>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <span>💧</span>
+
+                <div>
+                    <p>Need water today</p>
+                    <strong id="needWater">0</strong>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <span>🌱</span>
+
+                <div>
+                    <p>Upcoming</p>
+                    <strong id="upcoming">0</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Plants -->
+        <section class="plants-section">
+
+            <div class="section-heading plants-heading">
+
+                <div>
+                    <p class="small-title">YOUR COLLECTION</p>
+                    <h2>My plants</h2>
+                </div>
+
+                <span id="plantCount">0 plants</span>
+
+            </div>
+
+
+            <div id="plantList" class="plant-grid">
+
+                <!-- Plant cards will appear here -->
+
+            </div>
+
+
+            <div id="emptyState" class="empty-state">
+
+                <div>🪴</div>
+
+                <h3>Your plant family is empty</h3>
+
+                <p>
+                    Add your first plant above and start
+                    your little green collection.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Made with 🌿 & a little love</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
